@@ -45,6 +45,24 @@
         "size": "69 KB"
     },
     {
+        "name": "Nissarana Vanaya Evening Chanting",
+        "release_date": "25.11.2026",
+        "type": "package",
+        "category": "For build 129 and above",
+        "url": "https://github.com/bksubhuti/tpr_downloads/releases/download/packages/chant_nissarana.pkg.zip",
+        "filename": "chant_nissarana.pkg.zip",
+        "size": "16 KB"
+    },
+    {
+        "name": "Nā-Uyana Evening Chanting",
+        "release_date": "25.11.2026",
+        "type": "package",
+        "category": "For build 129 and above",
+        "url": "https://github.com/bksubhuti/tpr_downloads/releases/download/packages/chant_nauyana.pkg.zip",
+        "filename": "chant_nauyana.pkg.zip",
+        "size": "46 KB"
+    },
+    {
         "name": "ePitaka.org English (Full replacement of core texts with Pāḷi / English texts)",
         "release_date": "24.2.2026",
         "type": "books index",
