@@ -63,6 +63,15 @@
         "size": "46 KB"
     },
     {
+        "name": "Bhāvanā Vandanā (Bhavana Society, Book of Devotion)",
+        "release_date": "01.12.2026",
+        "type": "package",
+        "category": "For build 129 and above",
+        "url": "https://github.com/bksubhuti/tpr_downloads/releases/download/packages/chant_bhavana.pkg.zip",
+        "filename": "chant_bhavana.pkg.zip",
+        "size": "39 KB"
+    },
+    {
         "name": "ePitaka.org English (Full replacement of core texts with Pāḷi / English texts)",
         "release_date": "24.2.2026",
         "type": "books index",
